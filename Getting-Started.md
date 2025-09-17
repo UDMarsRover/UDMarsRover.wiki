@@ -21,7 +21,8 @@ You can download VS code [here](https://code.visualstudio.com/download).
 ## Step 6: Test the ROS 2 Dev Container
 Create your own branch when you join. You can use this branch later for patches and quick changes. To start, you may use it for experimentation. 
 
-Once in the repository in your command line (use `cd` and `ls` commmands), run the commands:
+Once in the repository in your command line (use `cd` commmand, `cd UDMarsRover`), run the commands line-by-line:
+Note, replace `<firstname>` with your first name and `<lastname>` with your lastname, like `john-doe`
 ```sh
 git fetch origin # Get the dev branch from GitHub
 git checkout -b <firstname>-<lastname> dev # Create a new branch from dev and check it out
