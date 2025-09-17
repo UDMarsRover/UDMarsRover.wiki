@@ -33,7 +33,7 @@ In VS Code, go to `File > Open Folder` and select the UDMarsRover folder contain
 This will build a docker container with ROS2 preinstalled.
 
 ## Step 7: Understand ROS
-- Follow the [ROS 2 Documentation]()https://docs.ros.org/en/humble/index.html).
+- Follow the [ROS 2 Documentation](https://docs.ros.org/en/humble/index.html).
 - Use [this interactive tool] to familiarize yourself with ROS 2 concepts. 
 
 
