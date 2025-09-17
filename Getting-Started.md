@@ -31,7 +31,7 @@ git push -u origin <firstname>-<lastname> # Push your branch to the origin (GitH
 
 In VS Code, go to `File > Open Folder` and select the UDMarsRover folder containing the repository. Then, click the button in the very bottom left corner of VS code and in the menu, select `Dev Container` to install the extension. Then click `Reopen in Container`.
 
-This will build a docker container with ROS2 preinstalled.
+This will build a docker container with ROS2 preinstalled. In VS Code, select `Terminal > New Terminal` from the top menu bar (it may be hidden behind three dots). You are now in an Ubuntu terminal with ROS2. Continue to the next step to learn how to use it.
 
 ## Step 7: Understand ROS
 - Follow the [ROS 2 Documentation](https://docs.ros.org/en/humble/index.html).
