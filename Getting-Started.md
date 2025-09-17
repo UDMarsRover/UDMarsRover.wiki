@@ -29,12 +29,12 @@ git checkout -b <firstname>-<lastname> dev # Create a new branch from dev and ch
 git push -u origin <firstname>-<lastname> # Push your branch to the origin (GitHub)
 ```
 
-In VS Code, go to `File > Open Folder` and select the UDMarsRover folder containing the repository. Then, click the button in the very bottom left corner of VS code and in the menu, select `Reopen in Container`.
+In VS Code, go to `File > Open Folder` and select the UDMarsRover folder containing the repository. Then, click the button in the very bottom left corner of VS code and in the menu, select `Dev Container` to install the extension. Then click `Reopen in Container`.
 
 This will build a docker container with ROS2 preinstalled.
 
 ## Step 7: Understand ROS
 - Follow the [ROS 2 Documentation](https://docs.ros.org/en/humble/index.html).
-- Use [this interactive tool] to familiarize yourself with ROS 2 concepts. 
+- Use [this interactive tool](https://robotics.rkuederle.com/ryterm/bootcamp.html) to familiarize yourself with ROS 2 concepts. 
 
 
