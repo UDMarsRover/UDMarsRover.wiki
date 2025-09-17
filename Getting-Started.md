@@ -24,7 +24,7 @@ Create your own branch when you join. You can use this branch later for patches 
 Once in the repository in your command line (use `cd` commmand, `cd UDMarsRover`), run the commands line-by-line:
 Note, replace `<firstname>` with your first name and `<lastname>` with your lastname, like `john-doe`
 ```sh
-git fetch origin # Get the dev branch from GitHub
+git checkout dev # Checkout the dev branch from GitHub
 git checkout -b <firstname>-<lastname> dev # Create a new branch from dev and check it out
 git push -u origin <firstname>-<lastname> # Push your branch to the origin (GitHub)
 ```
