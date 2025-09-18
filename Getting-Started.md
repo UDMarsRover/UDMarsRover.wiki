@@ -37,4 +37,10 @@ This will build a docker container with ROS2 preinstalled. In VS Code, select `T
 - Follow the [ROS 2 Documentation](https://docs.ros.org/en/humble/index.html).
 - Use [this interactive tool](https://robotics.rkuederle.com/ryterm/bootcamp.html) to familiarize yourself with ROS 2 concepts. 
 
+## Step 8: Begin Working
+Now that you have the environment setup, you can start coding. Within Visual Studio Code, there are many graphical git tools that supplement the command line interface.
+- To make commits, follow [this](https://code.visualstudio.com/docs/sourcecontrol/overview#_commit).
+- To create and switch branches, follow [this](https://code.visualstudio.com/docs/sourcecontrol/overview#_branches-and-tags).
+- For some other useful functions, check out [this](https://code.visualstudio.com/docs/sourcecontrol/overview#_git-status-bar-actions)
+
 
