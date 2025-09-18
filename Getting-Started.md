@@ -9,7 +9,7 @@ Access [this page](https://docs.docker.com/desktop/?) and scroll to the bottom f
 You can gain access to the Git repo (UDMarsRover) using [this form](https://forms.gle/SGQeb3xqw43zVAnp8). An admin will add you to the repo when your response is submitted. Please complete all sections of the form before requesting access. 
 
 ## Step 4: Clone the Repository
-You will need an ssh key connected to your account to contribute to the repository. Please follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to do so. 
+You will need an ssh key connected to your account to contribute to the repository. Please follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to do so. After creating the key, follow [this guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account?platform=windows) to connect it to your GitHub account.
 
 Once the ssh key has been added to your account, clone the repository in a command line:
 ```sh
