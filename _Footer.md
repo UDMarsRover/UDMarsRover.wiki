@@ -1,1 +1,1 @@
-&copy University of Dayton Mars Rover Team 2025
+© University of Dayton Mars Rover Team 2025
